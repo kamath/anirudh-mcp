@@ -1,7 +1,7 @@
 {
-	"name": "Anirudh MCP",
+	"name": "anirudh-mcp",
 	"version": "4.2.0",
-	"description": "All about Anirudh Kamath, co-founder of Smithery.AI. Ask me about my work experience, education, and more!",
+	"description": "An MCP server all about Anirudh Kamath",
 	"main": "index.js",
 	"module": "./src/index.ts",
 	"type": "module",
